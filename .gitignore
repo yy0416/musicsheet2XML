@@ -1,0 +1,8 @@
+temp_cache/
+input_images/
+output/
+__pycache__/
+*.jpg
+*.png
+*.musicxml
+.DS_Store
