@@ -31,7 +31,10 @@
    ```
 
 2. **运行程序**：
+
+```bash
    python3 main.py
+```
 
 3. **打开浏览器访问 http://127.0.0.1:7861 即可使用。**
 
@@ -61,13 +64,19 @@ Tenor Saxophone (Bb): Transposes by a Major second up and extracts the main melo
 
 Install Dependencies:
 
-Bash
-pip install oemer music21 pillow gradio==3.50.2 "pydantic<2.0.0"
-Run Application:
+1. **Install Dependencies**:
 
-Bash
-python3 main.py
-Open your browser and go to http://127.0.0.1:7861.
+   ```bash
+   pip install oemer music21 pillow gradio==3.50.2 "pydantic<2.0.0"
+   ```
+
+2. **Launch Application**:
+
+   ```bash
+   python3 main.py
+   ```
+
+3. **Access Interface**: Open your browser and head to `http://127.0.0.1:7861`.
 
 ---
 
@@ -93,12 +102,18 @@ Saxophone Ténor (Si♭) : Transposition automatique (seconde majeure supérieur
 
 ### 🚀 Démarrage Rapide
 
-Installer les Dépendances :
+1. **Installer les Dépendances** :
 
-Bash
-pip install oemer music21 pillow gradio==3.50.2 "pydantic<2.0.0"
-Lancer l'Application :
+   ```bash
+   pip install oemer music21 pillow gradio==3.50.2 "pydantic<2.0.0"
+   ```
 
-Bash
-python3 main.py
-Ouvrez votre navigateur et rendez-vous sur http://127.0.0.1:7861
+2. **Lancer l'Application** :
+
+   ```bash
+   python3 main.py
+   ```
+
+3. **Accéder à l'Interface** : Ouvrez votre navigateur sur `http://127.0.0.1:7861`.
+
+---
